@@ -1,16 +1,141 @@
-# React + Vite
+# 🛍️ MINI-BOUTIQUE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Application Web E-commerce avec React.js
 
-Currently, two official plugins are available:
+## 1. Présentation du projet
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Mini-Boutique est une application web e-commerce développée avec React.js. Elle permet aux utilisateurs de découvrir différents produits, consulter leurs détails et gérer leurs achats à travers un panier interactif.
 
-## React Compiler
+L'application propose une interface moderne et responsive inspirée des boutiques de mode en ligne.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 2. Objectifs du projet
 
-## Expanding the ESLint configuration
+- Créer une boutique en ligne interactive.
+- Afficher différents produits.
+- Organiser les produits par catégories.
+- Consulter les détails des produits.
+- Choisir les couleurs et les tailles disponibles.
+- Ajouter des produits au panier.
+- Modifier les quantités et supprimer des articles.
+- Calculer le prix total des achats.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 3. Technologies utilisées
+
+| Technologie | Utilisation |
+|---|---|
+| React.js | Interface utilisateur |
+| Vite | Création et lancement du projet |
+| JavaScript | Gestion des fonctionnalités |
+| React Router DOM | Navigation entre les pages |
+| Bootstrap | Mise en forme |
+| CSS | Design et personnalisation |
+| Context API | Gestion globale du panier |
+| JSX | Structure des composants |
+
+## 4. Structure du projet
+
+```text
+Mini-boutique/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── ProductCard.jsx
+│   │   └── Footer.jsx
+│   ├── pages/
+│   │   ├── Accueil.jsx
+│   │   ├── Produits.jsx
+│   │   ├── Details.jsx
+│   │   └── Panier.jsx
+│   ├── context/
+│   │   └── CartContext.jsx
+│   ├── data/
+│   │   └── produits.js
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── public/
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 5. Les principales pages
+
+### Page Accueil
+- Présentation de la boutique.
+- Mise en avant des produits.
+- Accès aux différentes catégories.
+
+### Page Produits
+- Affichage des produits disponibles.
+- Présentation des images et des prix.
+- Accès aux détails des produits.
+
+### Page Détails
+- Affichage des informations du produit.
+- Sélection des couleurs et des tailles.
+- Choix de la quantité.
+- Ajout au panier.
+
+### Page Panier
+- Affichage des articles ajoutés.
+- Gestion des quantités.
+- Suppression des articles.
+- Calcul du prix total.
+
+## 6. Fonctionnalités principales
+
+- Navigation avec React Router DOM.
+- Affichage dynamique des produits.
+- Gestion des couleurs et des tailles.
+- Gestion du panier avec Context API.
+- Mise à jour des quantités.
+- Calcul automatique du total.
+- Interface responsive.
+
+## 7. Installation et lancement
+
+### Prérequis
+- Node.js
+- npm
+- Visual Studio Code
+
+### Installation des dépendances
+
+```bash
+npm install
+```
+
+### Lancement du projet
+
+```bash
+npm run dev
+```
+
+### Adresse locale
+
+```text
+http://localhost:5173
+```
+
+## 8. Concepts React utilisés
+
+- Components : création de composants réutilisables.
+- Props : transmission des données.
+- useState : gestion des états locaux.
+- useContext : partage des données du panier.
+- useReducer : gestion des actions du panier.
+- useParams : récupération de l'identifiant du produit.
+- BrowserRouter : gestion de la navigation.
+
+## 9. Auteur
+
+**Nom et prénom :** Salma Elabidi
+
+**Formation :** Développement Digital
+
+**Projet :** Mini-Boutique E-commerce
+
+---
+
+© 2026 - Mini-Boutique
