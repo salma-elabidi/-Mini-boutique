@@ -92,8 +92,29 @@ Mini-boutique/
 - Mise à jour des quantités.
 - Calcul automatique du total.
 - Interface responsive.
+## 📸 7. Captures d'écran du projet
 
-## 7. Installation et lancement
+### 🏠 Page d'accueil
+Présentation de la boutique et des produits.
+
+![Page Accueil](docs/images/accueil.png)
+
+### 🛍️ Page Produits
+Affichage des différents produits disponibles.
+
+![Page Produits](docs/images/produits.png)
+
+### 👗 Page Détails
+Consultation des informations, choix des couleurs et des tailles.
+
+![Page Détails](docs/images/details.png)
+
+### 🛒 Page Panier
+Gestion des articles ajoutés et calcul du prix total.
+
+![Page Panier](docs/images/panier.png)
+
+## 8. Installation et lancement
 
 ### Prérequis
 - Node.js
@@ -118,7 +139,7 @@ npm run dev
 http://localhost:5173
 ```
 
-## 8. Concepts React utilisés
+## 9. Concepts React utilisés
 
 - Components : création de composants réutilisables.
 - Props : transmission des données.
@@ -128,7 +149,7 @@ http://localhost:5173
 - useParams : récupération de l'identifiant du produit.
 - BrowserRouter : gestion de la navigation.
 
-## 9. Auteur
+## 10. Auteur
 
 **Nom et prénom :** Salma Elabidi
 
